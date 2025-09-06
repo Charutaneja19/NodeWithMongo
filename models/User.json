@@ -1,0 +1,47 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@example.com",
+    "gender": "Male",
+    "jobTitle": "Software Engineer",
+    "createdAt": "2025-08-30T12:00:00Z",
+    "updatedAt": "2025-08-30T12:00:00Z"
+  },
+  {
+    "firstName": "Jane",
+    "lastName": "Smith",
+    "email": "jane.smith@example.com",
+    "gender": "Female",
+    "jobTitle": "Product Manager",
+    "createdAt": "2025-08-30T12:05:00Z",
+    "updatedAt": "2025-08-30T12:05:00Z"
+  },
+  {
+    "firstName": "Carlos",
+    "lastName": "Gomez",
+    "email": "carlos.gomez@example.com",
+    "gender": "Male",
+    "jobTitle": "UX Designer",
+    "createdAt": "2025-08-30T12:10:00Z",
+    "updatedAt": "2025-08-30T12:10:00Z"
+  },
+  {
+    "firstName": "Aisha",
+    "lastName": "Khan",
+    "email": "aisha.khan@example.com",
+    "gender": "Female",
+    "jobTitle": "Data Analyst",
+    "createdAt": "2025-08-30T12:15:00Z",
+    "updatedAt": "2025-08-30T12:15:00Z"
+  },
+  {
+    "firstName": "Liam",
+    "lastName": "Nguyen",
+    "email": "liam.nguyen@example.com",
+    "gender": "Male",
+    "jobTitle": "DevOps Engineer",
+    "createdAt": "2025-08-30T12:20:00Z",
+    "updatedAt": "2025-08-30T12:20:00Z"
+  }
+]
